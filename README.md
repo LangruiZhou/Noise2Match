@@ -1,5 +1,5 @@
 # Noise2Match
-This is the PyTorch implemention of our TMI 2026 paper **"Noise2Match: Self-Supervised Low-Dose CT Denoising via Adaptive Inter-Slice Matching"**. <a href="https://doi.org/10.1109/TMI.2026.3744092">[doi]</a> <a href="https://arxiv.org/abs/2610.18379">[arxiv]</a>
+This is the PyTorch implemention of our TMI 2026 paper **"Noise2Match: Self-Supervised Low-Dose CT Denoising via Adaptive Inter-Slice Matching"**. <a href="https://doi.org/10.1109/TMI.2026.3744092">[DOI]</a> <a href="https://arxiv.org/abs/2610.18379">[arXiv]</a>
 
 
 
